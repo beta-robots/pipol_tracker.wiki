@@ -13,6 +13,7 @@ Pipol Tracker is a multi-target and multi-detector people tracker for mobile rob
 * [ROS-Hydro] (http://www.ros.org)
 * [OpenCV](http://opencv.org/). (Already included in ROS)
 * [Eigen3] (http://eigen.tuxfamily.org). Linear algebra.
+* [pal_vision_msgs] (https://github.com/pal-robotics/pal_msgs/tree/hydro-devel/pal_vision_msgs). ROS messages from [PAL robotics] (http://www.pal-robotics.com/).
 
 ### How to get and build the code
 ```shell
@@ -31,5 +32,7 @@ A set of markers very useful for debugging purposes, such as particles, leg and 
 The set of targets being tracked. Each target holds the following:
 * an ID, which should be the same for a given person (that is the main goal and difficulty!)
 * a status, which indicates a friendship degree between the target and the robot. 
-* a position, expressed in robot-centered coordinates (base_link)
+* (x,y), a 2D position, expressed in robot-centered coordinates (base_link)
+* (vx,vy), a 2D velocity, expressed in robot-centered coordinates (base_link)
+* a 4x4 covariance matrix, expressing the uncertainty of the above 4 estimated values.
 
