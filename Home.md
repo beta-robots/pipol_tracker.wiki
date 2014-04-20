@@ -23,3 +23,8 @@ $ catkin_make --only-pkg-with-deps pipol_tracker_pkg
 $ roscd pipol_tracker_pkg/launch
 $ roslauch LAUNCH_FILE_NAME.launch
 ```
+### Output Messages
+# MarkerArray
+A set of markers very useful for debugging purposes, such as particles, leg and body detections, and targets coloured according their status.
+
+#PeopleArray
