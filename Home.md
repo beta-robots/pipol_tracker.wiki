@@ -36,3 +36,6 @@ The set of targets being tracked. Each target holds the following:
 * (vx,vy), a 2D velocity, expressed in robot-centered coordinates (base_link)
 * a 4x4 covariance matrix, expressing the uncertainty of the above 4 estimated values.
 
+### Learn More
+Click [here] (www.beta-robots.com/reemATiri.html) to learn more about how the tracker works. 
+
