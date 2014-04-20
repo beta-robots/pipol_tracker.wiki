@@ -37,5 +37,5 @@ The set of targets being tracked. Each target holds the following:
 * a 4x4 covariance matrix, expressing the uncertainty of the above 4 estimated values.
 
 ### Learn More
-Click [here] (www.beta-robots.com/reemATiri.html) to learn more about how the tracker works. 
+Click [here] (http://www.beta-robots.com/reemATiri.html) to learn more about how the tracker works. 
 
