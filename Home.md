@@ -11,7 +11,7 @@ Pipol Tracker is a multi-target and multi-detector people tracker for mobile rob
 
 ### Required library dependencies: 
 * [ROS-Hydro] (http://www.ros.org)
-* [OpenCV](http://opencv.org/). (Already included in ROS)
+* [OpenCV](http://opencv.org/). (Already included with ROS)
 * [Eigen3] (http://eigen.tuxfamily.org). Linear algebra.
 * [pal_vision_msgs] (https://github.com/pal-robotics/pal_msgs/tree/hydro-devel/pal_vision_msgs). ROS messages from [PAL robotics] (http://www.pal-robotics.com/).
 
