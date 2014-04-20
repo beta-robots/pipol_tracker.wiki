@@ -1,7 +1,7 @@
 <table>
     <tr>
         <td> 
-Pipol Tracker is a multi-target and multi-detector people tracker for mobile robots. It is based on particle filtering, launching a particle filter for each new target is tracks. As inputs, it requires an odometry source and at least a leg detector (usually come from laser scans). Currently, it also fuses detections from a visual body detector and a visual face detector. 
+Pipol Tracker is a multi-target and multi-detector people tracker for mobile robots. It is based on particle filtering, launching such a particle filter for each new target it tracks. As inputs, it requires an odometry source and at least a leg detector (usually come from laser scans). Currently, it also fuses detections from a visual body detector and a visual face detector. 
         </td>
         <td> 
 <img width="402" alt="pipol tracker picture" src="http://www.beta-robots.com/gitHubImgs/pipol_tracker.png">
