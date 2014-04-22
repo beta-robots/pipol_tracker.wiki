@@ -14,7 +14,7 @@ The package is fully integrated with new ROS-Hydro and its catkin build system.
 * Developed and Tested under [Ubuntu 12.04 LTS] (http://www.ubuntu.com)
 * [ROS-Hydro] (http://www.ros.org)
 * [OpenCV](http://opencv.org/). (Already included with ROS)
-* [Eigen3] (http://eigen.tuxfamily.org). Linear algebra.
+* [Eigen3] (http://eigen.tuxfamily.org). Linear algebra. Header-only library.
 * [pal_vision_msgs] (https://github.com/pal-robotics/pal_msgs/tree/hydro-devel/pal_vision_msgs). ROS messages from [PAL robotics] (http://www.pal-robotics.com/).
 
 ##### Checking dependencies and previous set-up
