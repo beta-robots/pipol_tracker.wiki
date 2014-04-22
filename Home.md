@@ -11,6 +11,7 @@ The package is fully integrated with new ROS-Hydro and its catkin build system.
 </table>
 
 ### Required library dependencies: 
+* Developed and Tested under [Ubuntu 12.04 LTS] (http://www.ubuntu.com)
 * [ROS-Hydro] (http://www.ros.org)
 * [OpenCV](http://opencv.org/). (Already included with ROS)
 * [Eigen3] (http://eigen.tuxfamily.org). Linear algebra.
@@ -21,8 +22,10 @@ The package is fully integrated with new ROS-Hydro and its catkin build system.
 $ rosversion -d //Check your ROS version is "hydro"
 $ locate signature_of_eigen3_matrix_library //finds where Eigen3 library is.
 $ export EIGEN3_INCLUDE_DIR=/usr/local/include/eigen3 //or any other location resulting from the command above where Eigen3 headers are stored
+```
 
 ### How to get and build the code
+```shell
 $ Move to your ROS-WS/src
 $ git clone https://github.com/beta-robots/pipol_tracker.git
 $ cd ..
@@ -30,6 +33,7 @@ $ catkin_make --only-pkg-with-deps pipol_tracker_pkg
 $ roscd pipol_tracker_pkg/launch
 $ roslauch LAUNCH_FILE_NAME.launch
 ```
+
 ### Output Messages
 #### MarkerArray
 A set of markers very useful for debugging purposes, such as particles, leg and body detections, and targets coloured according their status.
