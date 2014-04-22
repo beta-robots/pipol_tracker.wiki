@@ -16,8 +16,13 @@ The package is fully integrated with new ROS-Hydro and its catkin build system.
 * [Eigen3] (http://eigen.tuxfamily.org). Linear algebra.
 * [pal_vision_msgs] (https://github.com/pal-robotics/pal_msgs/tree/hydro-devel/pal_vision_msgs). ROS messages from [PAL robotics] (http://www.pal-robotics.com/).
 
-### How to get and build the code
+## Checking dependencies and previous set-up
 ```shell
+$ rosversion -d //Check your ROS version is "hydro"
+$ locate signature_of_eigen3_matrix_library //finds where Eigen3 library is.
+$ export EIGEN3_INCLUDE_DIR=/usr/local/include/eigen3 //or any other location resulting from the command above where Eigen3 headers are stored
+
+### How to get and build the code
 $ Move to your ROS-WS/src
 $ git clone https://github.com/beta-robots/pipol_tracker.git
 $ cd ..
