@@ -17,7 +17,7 @@ The package is fully integrated with new ROS-Hydro and its catkin build system.
 * [Eigen3] (http://eigen.tuxfamily.org). Linear algebra.
 * [pal_vision_msgs] (https://github.com/pal-robotics/pal_msgs/tree/hydro-devel/pal_vision_msgs). ROS messages from [PAL robotics] (http://www.pal-robotics.com/).
 
-#### Checking dependencies and previous set-up
+##### Checking dependencies and previous set-up
 ```shell
 $ rosversion -d //Check your ROS version is "hydro"
 $ locate signature_of_eigen3_matrix_library //finds where Eigen3 headers are. Usually at /usr/local/include/eigen3
