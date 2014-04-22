@@ -42,7 +42,7 @@ $ roslauch LAUNCH_FILE_NAME.launch
 ##### [MarkerArray.msg] (http://wiki.ros.org/rviz/DisplayTypes/Marker)
 A set of markers very useful for debugging purposes, such as particles, leg and body detections, and targets coloured according their status.
 
-##### [PeopleArray.msg] (https://github.com/beta-robots/pipol_tracker/msg/P)
+##### [personArray.msg] (blob/master/msg/personArray.msg)
 The set of targets being tracked. Each target holds the following:
 * an ID, which should be the same for a given person (that is the main goal and difficulty!)
 * a status, which indicates a friendship degree between the target and the robot. 
