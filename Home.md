@@ -20,9 +20,14 @@ The package is fully integrated with new ROS-Hydro and its catkin build system.
 #### Checking dependencies and previous set-up
 ```shell
 $ rosversion -d //Check your ROS version is "hydro"
-$ locate signature_of_eigen3_matrix_library //finds where Eigen3 library is.
-$ export EIGEN3_INCLUDE_DIR=/usr/local/include/eigen3 //or any other location resulting from the command above where Eigen3 headers are stored
+$ locate signature_of_eigen3_matrix_library //finds where Eigen3 library is. Usually at /usr/local/include/eigen3
+$ export EIGEN3_INCLUDE_DIR=[my_path_to_eigen3] //usually my_path_to_eigen3=/usr/local/include/eigen3
 ```
+You can add the last export command to the ~/.bashrc file to be valid for all bash sessions. 
+```shell
+$ echo export EIGEN3_INCLUDE_DIR=[my_path_to_eigen3] >> ~/.bashrc
+```
+
 
 ### How to get and build the code
 ```shell
