@@ -43,7 +43,7 @@ $ roslauch LAUNCH_FILE_NAME.launch
 A set of markers very useful for debugging purposes, such as particles, leg and body detections, and targets coloured according their status.
 
 ##### [personArray.msg] (https://github.com/beta-robots/pipol_tracker/blob/master/msg/personArray.msg)
-The set of targets/persons being tracked. It is a [Header] (http://docs.ros.org/hydro/api/std_msgs/html/msg/Header.html) with an array of [person]'s (https://github.com/beta-robots/pipol_tracker/blob/master/msg/person.msg). Each person holds the following:
+The set of targets/persons being tracked. It is a [Header] (http://docs.ros.org/hydro/api/std_msgs/html/msg/Header.html) with an array of [person] (https://github.com/beta-robots/pipol_tracker/blob/master/msg/person.msg)'s. Each person holds the following:
 * an ID, which should be the same for a given person (that is the main goal and difficulty!)
 * a status, which indicates a friendship degree between the target and the robot. 
 * (x,y), a 2D position, expressed in robot-centered coordinates (base_link)
