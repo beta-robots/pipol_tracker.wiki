@@ -7,7 +7,12 @@
     CSS<br>
     JavaScript
   </div>
-
+  <div id="content" style="background-color:#EEEEEE;height:200px;width:400px;float:left;">
+    Content goes here
+  </div>
+  <div id="footer" style="background-color:#FFA500;clear:both;text-align:center;">
+    Copyright © W3Schools.com
+  </div>
 </div>
 
 <table>
