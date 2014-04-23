@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html>
 <body>
 <div id="container" style="width:100%">
