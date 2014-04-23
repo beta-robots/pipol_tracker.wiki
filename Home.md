@@ -1,3 +1,8 @@
+<div id="container" style="width:100%">
+  <div id="header" style="background-color:#FFA500;">
+  <h3 style="margin-bottom:20px;margin-left:10px">Main Title of Web Page</h1></div>
+</div>
+
 <table>
     <tr>
         <td> 
