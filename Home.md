@@ -1,7 +1,7 @@
 <table>
     <tr>
         <td> 
-Pipol Tracker is a C++ multi-target and multi-detector **people tracker** for **mobile robots**. It is based on particle filtering, launching such a particle filter for each new target it tracks. As inputs, it requires an odometry source and at least a leg detector (usually come from laser scans). Currently, it also fuses detections from a visual body detector and a visual face detector. 
+Pipol Tracker is a C++ multi-target and multi-detector <b>people tracker</b> for <b>mobile robots</b>. It is based on particle filtering, launching such a particle filter for each new target it tracks. As inputs, it requires an odometry source and at least a leg detector (usually come from laser scans). Currently, it also fuses detections from a visual body detector and a visual face detector. 
 The package is fully integrated with new ROS-Hydro and its catkin build system.
         </td>
         <td> 
