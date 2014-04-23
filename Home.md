@@ -1,3 +1,4 @@
+<html>
 <body>
 <div id="container" style="width:100%">
   <div id="header" style="background-color:#FFA500;">
@@ -16,6 +17,7 @@
   </div>
 </div>
 </body>
+</html>
 
 <table>
     <tr>
