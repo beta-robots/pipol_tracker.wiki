@@ -18,6 +18,7 @@ The package is fully integrated with <b>ROS-Hydro</b> and its catkin build syste
 * [pal_vision_msgs] (https://github.com/pal-robotics/pal_msgs/tree/hydro-devel/pal_vision_msgs). ROS messages from [PAL robotics] (http://www.pal-robotics.com/).
 
 ##### Checking dependencies and previous set-up
+Before going to building process, it is a good idea to check if dependencies are ok, and set an environment variable to find Eigen3 headers. 
 ```shell
 $ rosversion -d //Check your ROS version is "hydro"
 $ locate signature_of_eigen3_matrix_library //finds where Eigen3 headers are. Usually at /usr/local/include/eigen3
