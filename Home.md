@@ -30,8 +30,8 @@ $ echo export EIGEN3_INCLUDE_DIR=[my_path_to_eigen3] >> ~/.bashrc
 ```
 
 ### How to get and build the code
+Move to your ROS-WS/src
 ```shell
-$ Move to your ROS-WS/src
 $ git clone https://github.com/beta-robots/pipol_tracker.git
 $ cd ..
 $ catkin_make --only-pkg-with-deps pipol_tracker_pkg
