@@ -30,7 +30,7 @@ $ echo export EIGEN3_INCLUDE_DIR=[my_path_to_eigen3] >> ~/.bashrc
 ```
 
 ### How to get and build the code
-Move to your ROS CATKIN Workspace. From there execute: 
+Move to your ROS CATKIN Workspace. From there, execute: 
 ```shell
 $ source devel/setup.bash
 $ cd src
@@ -56,3 +56,5 @@ The set of targets/persons being tracked. It is a [Header] (http://docs.ros.org/
 ### Learn More
 Click [here] (http://www.beta-robots.com/reemATiri.html) to learn more about how the tracker works. 
 
+### Contact 
+You can report bugs or pose questions by mailing to devel [AT] beta-robots.com
