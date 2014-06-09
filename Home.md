@@ -15,7 +15,8 @@ The package is fully integrated with <b>ROS-Hydro</b> and its catkin build syste
 * [ROS-Hydro] (http://www.ros.org)
 * [OpenCV](http://opencv.org/). (Already included with ROS)
 * [Eigen3] (http://eigen.tuxfamily.org). Linear algebra. Header-only library. (Already included with ROS)
-* [pal_vision_msgs] (https://github.com/pal-robotics/pal_msgs/tree/hydro-devel/pal_vision_msgs). ROS messages from [PAL robotics] (http://www.pal-robotics.com/).
+* [pal_vision_msgs] (https://github.com/pal-robotics/pal_msgs/tree/hydro-devel/pal_vision_msgs). ROS messages from [PAL robotics] (http://www.pal-robotics.com/), required to use 2013 rosbags.
+* [pal_detection_msgs] (https://github.com/pal-robotics/pal_msgs.git). ROS messages from [PAL robotics] (http://www.pal-robotics.com/), 2014 version.
 
 ##### Checking dependencies and previous set-up
 Before going to building process, it is a good idea to check if dependencies are ok, and set an environment variable to find Eigen3 headers. 
