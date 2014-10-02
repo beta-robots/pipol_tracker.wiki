@@ -4,23 +4,11 @@ Pipol Tracker is a C++ multi-target and multi-detector <b>people tracker</b> for
 
 ### Required library dependencies: 
 * Developed and Tested under [Ubuntu 12.04 LTS and 14.04 LTS] (http://www.ubuntu.com)
-* [ROS-Hydro, ROS-Indigo] (http://www.ros.org)
+* [ROS-Hydro, ROS-Indigo] (http://www.ros.org). Check it with `rosversion -d`
 * [OpenCV](http://opencv.org/). (Already included with ROS)
 * [Eigen3] (http://eigen.tuxfamily.org). Linear algebra. Header-only library. (Already included with ROS)
-* [pal_vision_msgs] (https://github.com/pal-robotics/pal_msgs/tree/hydro-devel/pal_vision_msgs). ROS messages from [PAL robotics] (http://www.pal-robotics.com/), required to use 2013 rosbags.
-* [pal_detection_msgs] (https://github.com/pal-robotics/pal_msgs.git). ROS messages from [PAL robotics] (http://www.pal-robotics.com/), 2014 version.
+* [pal_detection_msgs] (https://github.com/pal-robotics/pal_msgs.git). ROS messages from [PAL robotics] (http://www.pal-robotics.com/) detectors. 
 
-##### Checking dependencies and previous set-up
-Before going to building process, it is a good idea to check if dependencies are ok, and set an environment variable to find Eigen3 headers. 
-```shell
-$ rosversion -d //Check your ROS version is "hydro" or "indigo"
-$ locate signature_of_eigen3_matrix_library //finds where Eigen3 headers are. Usually at /usr/local/include/eigen3
-$ export EIGEN3_INCLUDE_DIR=[my_path_to_eigen3] //usually [my_path_to_eigen3]=/usr/local/include/eigen3
-```
-You can add the last export command to the ~/.bashrc file to be valid for all bash sessions. 
-```shell
-$ echo export EIGEN3_INCLUDE_DIR=[my_path_to_eigen3] >> ~/.bashrc
-```
 
 ### How to get and build the code
 Move to your ROS CATKIN Workspace. From there, execute: 
