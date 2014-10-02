@@ -1,10 +1,10 @@
-Pipol Tracker is a C++ multi-target and multi-detector <b>people tracker</b> for <b>mobile robots</b>. It is based on particle filtering, launching such a particle filter for each new target it tracks. As inputs, it requires an odometry source and at least a leg detector (usually come from laser scans). Currently, it's also ready to fuse detections from a monocular 2D body detector, a visual face detector and a depth image 3D body detector. The package is fully integrated with <b>ROS-Hydro</b> and its catkin build system.
+Pipol Tracker is a C++ multi-target and multi-detector <b>people tracker</b> for <b>mobile robots</b>. It is based on particle filtering, launching such a particle filter for each new target it tracks. As inputs, it requires an odometry source and at least a leg detector (usually come from laser scans), but it is  currently ready to fuse detections from a monocular 2D body detector, a visual face detector and a depth image 3D body detector. The package is fully integrated with <b>ROS-Hydro/Indigo</b> and its catkin build system.
 
 ![pipol_tracker.png](http://www.beta-robots.com/gitHubImgs/pipol_tracker.png)
 
 ### Required library dependencies: 
-* Developed and Tested under [Ubuntu 12.04 LTS] (http://www.ubuntu.com)
-* [ROS-Hydro] (http://www.ros.org)
+* Developed and Tested under [Ubuntu 12.04 LTS and 14.04 LTS] (http://www.ubuntu.com)
+* [ROS-Hydro, ROS-Indigo] (http://www.ros.org)
 * [OpenCV](http://opencv.org/). (Already included with ROS)
 * [Eigen3] (http://eigen.tuxfamily.org). Linear algebra. Header-only library. (Already included with ROS)
 * [pal_vision_msgs] (https://github.com/pal-robotics/pal_msgs/tree/hydro-devel/pal_vision_msgs). ROS messages from [PAL robotics] (http://www.pal-robotics.com/), required to use 2013 rosbags.
@@ -13,7 +13,7 @@ Pipol Tracker is a C++ multi-target and multi-detector <b>people tracker</b> for
 ##### Checking dependencies and previous set-up
 Before going to building process, it is a good idea to check if dependencies are ok, and set an environment variable to find Eigen3 headers. 
 ```shell
-$ rosversion -d //Check your ROS version is "hydro"
+$ rosversion -d //Check your ROS version is "hydro" or "indigo"
 $ locate signature_of_eigen3_matrix_library //finds where Eigen3 headers are. Usually at /usr/local/include/eigen3
 $ export EIGEN3_INCLUDE_DIR=[my_path_to_eigen3] //usually [my_path_to_eigen3]=/usr/local/include/eigen3
 ```
