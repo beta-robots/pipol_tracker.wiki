@@ -17,8 +17,8 @@ $ source devel/setup.bash
 $ cd src
 $ git clone https://github.com/beta-robots/pipol_tracker.git
 $ cd ..
-$ catkin_make --only-pkg-with-deps pipol_tracker_pkg
-$ roscd pipol_tracker_pkg/launch
+$ catkin_make --only-pkg-with-deps pipol_tracker
+$ roscd pipol_tracker/launch
 $ roslauch LAUNCH_FILE_NAME.launch
 ```
 
