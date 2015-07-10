@@ -22,6 +22,14 @@ $ roscd pipol_tracker/launch
 $ roslauch LAUNCH_FILE_NAME.launch
 ```
 
+### Downloading a specific tag
+After cloning as listed above: 
+```shell
+$ cd pipol_tracker
+$ git tag -l  //that lists the tags
+$ git checkout [tag name]
+```
+
 ### Output Messages
 ##### [MarkerArray.msg] (http://wiki.ros.org/rviz/DisplayTypes/Marker)
 A set of markers very useful for debugging purposes, such as particles, leg and body detections, and targets coloured according their status.
